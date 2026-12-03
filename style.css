@@ -203,10 +203,11 @@ li:hover {
     border-radius: 8px;
 }
 .notificacion p {
-    margin-left: 10px;
+
+    margin-left: 2%;
     display: flex;
     align-items: center;   
-    gap: 6px;              
+    gap: 10px;              
     
 }
 
@@ -351,6 +352,7 @@ li:hover {
     font-size: 16px;
     line-height: 100%;
     letter-spacing: 2%;
+    
 }
 
 .footer .fot ul {
@@ -371,6 +373,7 @@ li:hover {
     letter-spacing: 2%;
 }
 .logoFot{
+    margin-top: 10px;
     width: 166px;
     height: 24px;
     display: flex;
@@ -387,6 +390,29 @@ li:hover {
     font-size: 14px;
     line-height: 100%;
     letter-spacing: 2%;
+    color: #828282;
+}
+.seccion7{
+    width: 1440px;
+    height: 40px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-color: #EBEBEB;
+}
+.sect7{
+    width: 162px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15%;
+}
+.copyR{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    letter-spacing: 0%;
     color: #4F4F4F;
 }
 .textoAzul{
